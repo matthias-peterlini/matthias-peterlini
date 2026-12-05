@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d14,50:5b2bd6,100:8c52ff&height=220&section=header&text=Matthias%20Peterlini&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=technical%20founder%20%C2%B7%20builder%20of%20weird%20%26%20useful%20things&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d14,50:5b2bd6,100:8c52ff&height=220&section=header&text=Matthias%20Peterlini&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=technical%20founder%20%C2%B7%20builder%20of%20weird%20and%20useful%20things&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
