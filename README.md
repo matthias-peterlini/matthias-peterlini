@@ -124,11 +124,10 @@ impl Matthias {
 <br>
 
 <!-- ═══════════════════════════  ORGS  ═══════════════════════════ -->
-## `> echo $ORGS`
+## `> echo $ORG`
 
 <p align="center">
   <a href="https://github.com/ticly-it"><img src="https://img.shields.io/badge/@ticly--it-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
-  <a href="https://github.com/ArcBase-Org"><img src="https://img.shields.io/badge/@ArcBase--Org-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
 </p>
 
 <br>
