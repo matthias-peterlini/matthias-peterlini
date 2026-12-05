@@ -54,8 +54,22 @@ impl Matthias {
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 ## `> ls ~/projects`
 
-<!-- ─────────────── justOS ─────────────── -->
-<h2 align="center">⭐ justOS</h2>
+<!-- ─────────────── justapps ─────────────── -->
+<p align="center">
+  <a href="https://www.justapps.it"><img src="https://www.justapps.it/favicon.svg?v=8" width="72"/></a>
+</p>
+<h2 align="center">justapps</h2>
+
+<p align="center"><i>Simple, focused, open-source apps. No ads, no mandatory accounts. justOS is the home they all live in.</i></p>
+
+<p align="center">
+  <a href="https://www.justapps.it"><img src="https://img.shields.io/badge/justapps.it-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://justos.dev"><img src="https://img.shields.io/badge/justos.dev-141414?style=for-the-badge&logo=rust&logoColor=FF5A1F"/></a>
+  <a href="https://github.com/justapps-it"><img src="https://img.shields.io/badge/@justapps--it-141414?style=for-the-badge&logo=github&logoColor=FF5A1F"/></a>
+</p>
+
+<!-- ─────────────── justOS (inside justapps) ─────────────── -->
+<h3 align="center"><img src="assets/logos/justos.png" width="28"/>&nbsp; justOS — the flagship</h3>
 
 <p align="center">
   <a href="https://github.com/justapps-it/justOS"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/brand/justos-banner.png" width="100%"/></a>
@@ -98,25 +112,10 @@ impl Matthias {
 </tr>
 </table>
 
-<br>
-
-<!-- ─────────────── justapps ─────────────── -->
-<p align="center">
-  <a href="https://www.justapps.it"><img src="https://www.justapps.it/favicon.svg?v=8" width="72"/></a>
-</p>
-<h2 align="center">The justapps ecosystem</h2>
-
-<p align="center"><i>Simple, focused, open-source apps. No ads, no mandatory accounts. justOS is the home they all live in.</i></p>
-
-<p align="center">
-  <a href="https://www.justapps.it"><img src="https://img.shields.io/badge/justapps.it-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://justos.dev"><img src="https://img.shields.io/badge/justos.dev-141414?style=for-the-badge&logo=rust&logoColor=FF5A1F"/></a>
-  <a href="https://github.com/justapps-it"><img src="https://img.shields.io/badge/@justapps--it-141414?style=for-the-badge&logo=github&logoColor=FF5A1F"/></a>
-</p>
+### 🧩 The other apps
 
 | | App | What it does |
 |:-:|---|---|
-| <img src="assets/logos/justos.png" width="44"/> | **[justOS](https://justos.dev)** | The operating system: written from scratch in Rust, GPL, no ads, no forced account, no surprise restarts |
 | 📱 | **[justOS Link](https://link.justos.dev)** | Pairs your Android phone with justOS: files both ways, trackpad and keyboard, screen mirroring, notifications and clipboard, encrypted on your own network |
 | <img src="assets/logos/justcode.png" width="44"/> | **[justCode](https://code.justapps.it)** | AI coding IDE for the terminal and desktop; an orchestrator hands tasks to parallel sub-agents |
 | <img src="assets/logos/justconvert.png" width="44"/> | **[justConvert](https://convert.justapps.it)** | Converts any file to any format, right in the browser |
