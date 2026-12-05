@@ -100,53 +100,44 @@ impl Matthias {
 
 <br>
 
-<!-- ─────────────── ticly ─────────────── -->
-<h2 align="center">🟣 The ticly ecosystem</h2>
+<!-- ─────────────── justapps ─────────────── -->
+<p align="center">
+  <a href="https://www.justapps.it"><img src="https://www.justapps.it/favicon.svg?v=8" width="72"/></a>
+</p>
+<h2 align="center">The justapps ecosystem</h2>
+
+<p align="center"><i>Simple, focused, open-source apps. No ads, no mandatory accounts. justOS is the home they all live in.</i></p>
 
 <p align="center">
-  <a href="https://ticly.it"><img src="https://img.shields.io/badge/ticly.it-8c52ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://github.com/ticly-it"><img src="https://img.shields.io/badge/@ticly--it-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
+  <a href="https://www.justapps.it"><img src="https://img.shields.io/badge/justapps.it-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://justos.dev"><img src="https://img.shields.io/badge/justos.dev-141414?style=for-the-badge&logo=rust&logoColor=FF5A1F"/></a>
+  <a href="https://github.com/justapps-it"><img src="https://img.shields.io/badge/@justapps--it-141414?style=for-the-badge&logo=github&logoColor=FF5A1F"/></a>
 </p>
 
-<p align="center"><i>One brand, one design language: dark, glassy, purple. Software, services and hardware.</i></p>
-
-| | Product | What it is |
+| | App | What it does |
 |:-:|---|---|
-| 🤖 | **ticly AI** | Multi-model AI chat with five subscription tiers — [ai.ticly.cloud](https://ai.ticly.cloud) |
-| 🎵 | **ticly Music** | Music app for web, iOS (Swift) and Android |
-| 🗺️ | **ticly maps** | Maps and navigation |
-| 🌐 | **ticly browser** | ticly's own web browser |
-| ☁️ | **ticly cloud** | Cloud storage, plus the open-source [CloudManager](https://github.com/ticly-it/server-file-manager) file manager |
-| ✅ | **ticly Do** | To-do and tasks |
-| 💬 | **ticly EnChat** | Chat app |
-| 📻 | **ticly Radio · Weather · Finance** | Everyday utility apps |
-| 🐧 | **ticly OS** | Arch-based distro with a frosted-glass Hyprland desktop and a Tauri file manager |
-| 🖥️ | **ticly mini PC** | Self-designed mini PC: custom KiCad I/O board, 3D-printed case, under 200 € |
+| <img src="assets/logos/justos.png" width="44"/> | **[justOS](https://justos.dev)** | The operating system: written from scratch in Rust, GPL, no ads, no forced account, no surprise restarts |
+| 📱 | **[justOS Link](https://link.justos.dev)** | Pairs your Android phone with justOS: files both ways, trackpad and keyboard, screen mirroring, notifications and clipboard, encrypted on your own network |
+| <img src="assets/logos/justcode.png" width="44"/> | **[justCode](https://code.justapps.it)** | AI coding IDE for the terminal and desktop; an orchestrator hands tasks to parallel sub-agents |
+| <img src="assets/logos/justconvert.png" width="44"/> | **[justConvert](https://convert.justapps.it)** | Converts any file to any format, right in the browser |
+| <img src="assets/logos/justclip.png" width="44"/> | **[justClip](https://clip.justapps.it)** | Watches a Twitch or YouTube chat, finds the peaks and cuts subtitled horizontal and vertical clips |
+| <img src="assets/logos/justshare.png" width="44"/> | **[justShare](https://share.justapps.it)** | End-to-end encrypted phone-to-phone sharing over Wi-Fi, with a code, or offline through the camera |
+| <img src="assets/logos/justchords.png" width="44"/> | **[justChords](https://chords.justapps.it)** | Chord sheets made interactive: transpose, capo hints, diagrams, stage mode, tuner and metronome |
+| 🎨 | **[justUi](https://ui.justapps.it)** | Glass-style UI components for React, SwiftUI and Jetpack Compose |
+| ⛏️ | **[justSmp](https://justsmp.it)** | Minecraft Java survival server with economy, shops and player auctions |
 
-**Open source from ticly**
+**Open source**
 
 <p align="center">
-  <a href="https://github.com/ticly-it/nexus-client"><img src="assets/cards/ticly-it-nexus-client.svg" width="49%" /></a>
-  <a href="https://github.com/ticly-it/rustos"><img src="assets/cards/ticly-it-rustos.svg" width="49%" /></a>
-  <a href="https://github.com/ticly-it/better-for-spotify"><img src="assets/cards/ticly-it-better-for-spotify.svg" width="49%" /></a>
-  <a href="https://github.com/ticly-it/better-for-youtube"><img src="assets/cards/ticly-it-better-for-youtube.svg" width="49%" /></a>
-  <a href="https://github.com/ticly-it/better-for-yt-music"><img src="assets/cards/ticly-it-better-for-yt-music.svg" width="49%" /></a>
-  <a href="https://github.com/ticly-it/server-file-manager"><img src="assets/cards/ticly-it-server-file-manager.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustCode"><img src="assets/cards/justapps-it-JustCode.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustConvert"><img src="assets/cards/justapps-it-JustConvert.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustClip"><img src="assets/cards/justapps-it-JustClip.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustShare"><img src="assets/cards/justapps-it-JustShare.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustChords"><img src="assets/cards/justapps-it-JustChords.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/justUi"><img src="assets/cards/justapps-it-justUi.svg" width="49%" /></a>
 </p>
 
 <br>
-
-<!-- ─────────────── justapps ─────────────── -->
-### 🧩 [justapps](https://github.com/justapps-it) — simple, focused apps
-
-<p align="center">
-  <a href="https://github.com/justapps-it/justUi"><img src="assets/cards/justapps-it-justUi.svg" width="49%" /></a>
-  <a href="https://github.com/justapps-it/JustCode"><img src="assets/cards/justapps-it-JustCode.svg" width="49%" /></a>
-  <a href="https://github.com/justapps-it/JustChords"><img src="assets/cards/justapps-it-JustChords.svg" width="49%" /></a>
-  <a href="https://github.com/justapps-it/JustShare"><img src="assets/cards/justapps-it-JustShare.svg" width="49%" /></a>
-  <a href="https://github.com/justapps-it/JustClip"><img src="assets/cards/justapps-it-JustClip.svg" width="49%" /></a>
-  <a href="https://github.com/justapps-it/JustConvert"><img src="assets/cards/justapps-it-JustConvert.svg" width="49%" /></a>
-</p>
 
 ### 📦 More repos
 
