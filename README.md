@@ -35,7 +35,7 @@ impl Matthias {
         Self {
             location: "Rovereto, Trentino 🇮🇹",
             studying: "Automation @ Istituto Marconi",
-            building: vec!["ticly", "justOS", "Oxbeat", "Happyphobia"],
+            building: vec!["ticly", "justapps", "justOS", "Oxbeat", "Happyphobia"],
             hardware: vec!["ESP32", "KiCad PCBs", "mBot Ranger (RoboCup)"],
             motto:    "If it doesn't exist yet, build it.",
         }
@@ -44,6 +44,7 @@ impl Matthias {
 ```
 
 - 🟣 Founder of **[ticly](https://ticly.it)** — an ecosystem of products: **ticly AI**, **ticly maps**, **ticly OS** and a **ticly mini PC**
+- 🧩 Building **[justapps](https://github.com/justapps-it)** — justOS, justUi, JustCode, JustShare, JustClip, JustConvert, JustChords and more
 - 🦀 Writing operating systems and audio tools in **Rust**
 - ⚡ Designing my own boards in **KiCad** — currently a stackable 4-PCB ESP32 Bluetooth speaker
 - 🤖 Training for **RoboCup Junior**
@@ -60,6 +61,18 @@ impl Matthias {
   <a href="https://github.com/matthias-peterlini/Oxbeat-beats"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=Oxbeat-beats&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
   <a href="https://github.com/matthias-peterlini/TVos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=TVos&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
   <a href="https://github.com/matthias-peterlini/chordly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=chordly&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+</p>
+
+### 🧩 [justapps](https://github.com/justapps-it) — a suite of simple, focused apps
+
+<p align="center">
+  <a href="https://github.com/justapps-it/justOS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=justOS&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/justUi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=justUi&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/JustCode"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustCode&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/JustChords"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustChords&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/JustShare"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustShare&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/JustClip"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustClip&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/JustConvert"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustConvert&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
 </p>
 
 ### 🧪 Off-GitHub (for now)
@@ -122,10 +135,11 @@ impl Matthias {
 <br>
 
 <!-- ═══════════════════════════  ORGS  ═══════════════════════════ -->
-## `> echo $ORG`
+## `> echo $ORGS`
 
 <p align="center">
   <a href="https://github.com/ticly-it"><img src="https://img.shields.io/badge/@ticly--it-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
+  <a href="https://github.com/justapps-it"><img src="https://img.shields.io/badge/@justapps--it-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
 </p>
 
 <br>
