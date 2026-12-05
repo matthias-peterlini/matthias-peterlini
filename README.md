@@ -54,34 +54,113 @@ impl Matthias {
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 ## `> ls ~/projects`
 
-<p align="center">
-  <a href="https://github.com/matthias-peterlini/justOS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=justOS&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240&hide_border=false" /></a>
-  <a href="https://github.com/matthias-peterlini/Oxbeat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=Oxbeat&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/matthias-peterlini/Oxbeat-Sounds"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=Oxbeat-Sounds&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/matthias-peterlini/Oxbeat-beats"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=Oxbeat-beats&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/matthias-peterlini/TVos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=TVos&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/matthias-peterlini/chordly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matthias-peterlini&repo=chordly&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-</p>
-
-### 🧩 [justapps](https://github.com/justapps-it) — a suite of simple, focused apps
+<!-- ─────────────── justOS ─────────────── -->
+<h2 align="center">⭐ justOS</h2>
 
 <p align="center">
-  <a href="https://github.com/justapps-it/justOS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=justOS&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/justUi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=justUi&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/JustCode"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustCode&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/JustChords"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustChords&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/JustShare"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustShare&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/JustClip"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustClip&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
-  <a href="https://github.com/justapps-it/JustConvert"><img src="https://github-readme-stats.vercel.app/api/pin/?username=justapps-it&repo=JustConvert&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&border_color=2a2240" /></a>
+  <a href="https://github.com/justapps-it/justOS"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/brand/justos-banner.png" width="100%"/></a>
 </p>
 
-### 🧪 Off-GitHub (for now)
+<p align="center">
+  <b>An x86-64 operating system written from scratch in Rust.</b><br>
+  Own bootloader, kernel, file system, drivers and desktop. Firefox, Linux apps and Windows apps run on top.
+</p>
+
+<p align="center">
+  <a href="https://github.com/justapps-it/justOS"><img src="https://img.shields.io/badge/View_on_GitHub-8c52ff?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/100%25-Rust-0d0d14?style=for-the-badge&logo=rust&logoColor=8c52ff"/>
+  <img src="https://img.shields.io/badge/license-GPL--3.0-0d0d14?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/scrivania.png" width="85%"/>
+</p>
+
+- 🧱 **Nothing borrowed.** No Linux, Unix or Windows code and no third-party crates: just Rust `core` and `alloc`
+- 🚀 **JustBoot** loaders for BIOS and UEFI; one image boots from USB, disk or live CD
+- 💾 Its own file system (**JustFS**) and pluggable drivers for NVMe, SATA, USB, network cards, HD Audio and ACPI
+- 🏝️ A **dynamic bar** that morphs into the dock, app search, control center, lock screen, notifications and music player
+- 🐧 **Linux compatibility** with an in-kernel Wayland compositor: Firefox ESR, GTK 3 and `.deb` installs work
+- 🪟 **Windows apps** start with a double-click through Wine 10
+- 🛒 App store with LibreOffice, GIMP, Blender and more, plus A/B updates, phone-style permissions and a ~60 MiB idle desktop
+- 📱 **JustOS Connect** pairs your Android phone for file sharing, remote control and notifications
+
+<table>
+<tr>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/lanciatore.png" width="100%"/><br><sub>Launchpad</sub></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/centro-controllo.png" width="100%"/><br><sub>Control center</sub></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/programmi-windows.png" width="100%"/><br><sub>Windows programs</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/negozio.png" width="100%"/><br><sub>App store</sub></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/blender.png" width="100%"/><br><sub>Blender</sub></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/justapps-it/justOS/main/docs/screenshots/blocco.png" width="100%"/><br><sub>Lock screen</sub></td>
+</tr>
+</table>
+
+<br>
+
+<!-- ─────────────── ticly ─────────────── -->
+<h2 align="center">🟣 The ticly ecosystem</h2>
+
+<p align="center">
+  <a href="https://ticly.it"><img src="https://img.shields.io/badge/ticly.it-8c52ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://github.com/ticly-it"><img src="https://img.shields.io/badge/@ticly--it-0d0d14?style=for-the-badge&logo=github&logoColor=8c52ff"/></a>
+</p>
+
+<p align="center"><i>One brand, one design language: dark, glassy, purple. Software, services and hardware.</i></p>
+
+| | Product | What it is |
+|:-:|---|---|
+| 🤖 | **ticly AI** | Multi-model AI chat with five subscription tiers — [ai.ticly.cloud](https://ai.ticly.cloud) |
+| 🎵 | **ticly Music** | Music app for web, iOS (Swift) and Android |
+| 🗺️ | **ticly maps** | Maps and navigation |
+| 🌐 | **ticly browser** | ticly's own web browser |
+| ☁️ | **ticly cloud** | Cloud storage, plus the open-source [CloudManager](https://github.com/ticly-it/server-file-manager) file manager |
+| ✅ | **ticly Do** | To-do and tasks |
+| 💬 | **ticly EnChat** | Chat app |
+| 📻 | **ticly Radio · Weather · Finance** | Everyday utility apps |
+| 🐧 | **ticly OS** | Arch-based distro with a frosted-glass Hyprland desktop and a Tauri file manager |
+| 🖥️ | **ticly mini PC** | Self-designed mini PC: custom KiCad I/O board, 3D-printed case, under 200 € |
+
+**Open source from ticly**
+
+<p align="center">
+  <a href="https://github.com/ticly-it/nexus-client"><img src="assets/cards/ticly-it-nexus-client.svg" width="49%" /></a>
+  <a href="https://github.com/ticly-it/rustos"><img src="assets/cards/ticly-it-rustos.svg" width="49%" /></a>
+  <a href="https://github.com/ticly-it/better-for-spotify"><img src="assets/cards/ticly-it-better-for-spotify.svg" width="49%" /></a>
+  <a href="https://github.com/ticly-it/better-for-youtube"><img src="assets/cards/ticly-it-better-for-youtube.svg" width="49%" /></a>
+  <a href="https://github.com/ticly-it/better-for-yt-music"><img src="assets/cards/ticly-it-better-for-yt-music.svg" width="49%" /></a>
+  <a href="https://github.com/ticly-it/server-file-manager"><img src="assets/cards/ticly-it-server-file-manager.svg" width="49%" /></a>
+</p>
+
+<br>
+
+<!-- ─────────────── justapps ─────────────── -->
+### 🧩 [justapps](https://github.com/justapps-it) — simple, focused apps
+
+<p align="center">
+  <a href="https://github.com/justapps-it/justUi"><img src="assets/cards/justapps-it-justUi.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustCode"><img src="assets/cards/justapps-it-JustCode.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustChords"><img src="assets/cards/justapps-it-JustChords.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustShare"><img src="assets/cards/justapps-it-JustShare.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustClip"><img src="assets/cards/justapps-it-JustClip.svg" width="49%" /></a>
+  <a href="https://github.com/justapps-it/JustConvert"><img src="assets/cards/justapps-it-JustConvert.svg" width="49%" /></a>
+</p>
+
+### 📦 More repos
+
+<p align="center">
+  <a href="https://github.com/matthias-peterlini/Oxbeat"><img src="assets/cards/matthias-peterlini-Oxbeat.svg" width="49%" /></a>
+  <a href="https://github.com/matthias-peterlini/Oxbeat-beats"><img src="assets/cards/matthias-peterlini-Oxbeat-beats.svg" width="49%" /></a>
+  <a href="https://github.com/matthias-peterlini/TVos"><img src="assets/cards/matthias-peterlini-TVos.svg" width="49%" /></a>
+  <a href="https://github.com/matthias-peterlini/chordly"><img src="assets/cards/matthias-peterlini-chordly.svg" width="49%" /></a>
+</p>
+
+### 🧪 Other projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **ticly AI** | Multi-model AI chatbot with 5 subscription tiers — [ai.ticly.cloud](https://ai.ticly.cloud) | OpenRouter · Gemini · Groq |
-| **ticly OS** | Arch-based distro with its own frosted-glass Wayland desktop | Hyprland · archiso · Tauri v2 |
-| **ticly mini PC** | Self-designed mini PC: custom I/O board, 3D-printed case, < 200 € | KiCad · 3D printing |
 | **BeatBox FX v3** | ESP32 Bluetooth speaker on 4 stackable PCBs | ESP32 · KiCad |
 | **Vento** | In-browser navigation app with Italian voice guidance | Google Maps JS API |
 | **Happyphobia** | First-person horror game in a theme park gone wrong | Roblox · Luau |
@@ -120,16 +199,7 @@ impl Matthias {
 ## `> git log --stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matthias-peterlini&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&icon_color=8c52ff&text_color=c9c9d9&border_color=2a2240" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matthias-peterlini&layout=compact&langs_count=6&theme=tokyonight&bg_color=0d0d14&title_color=8c52ff&text_color=c9c9d9&border_color=2a2240" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=matthias-peterlini&theme=tokyonight&background=0d0d14&ring=8c52ff&fire=8c52ff&currStreakLabel=8c52ff&sideLabels=c9c9d9&dates=6b6b80&border=2a2240" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matthias-peterlini&bg_color=0d0d14&color=c9c9d9&line=8c52ff&point=ffffff&area=true&area_color=8c52ff&hide_border=true&custom_title=Contribution%20graph" />
 </p>
 
 <br>
