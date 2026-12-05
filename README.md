@@ -158,6 +158,18 @@ impl Matthias {
 
 <br>
 
+<!-- RECENT:START -->
+### 🔭 Recently active
+
+- [justapps-it/justOS](https://github.com/justapps-it/justOS) · updated 26 minutes ago
+- [matthias-peterlini/Oxbeat](https://github.com/matthias-peterlini/Oxbeat) · updated 2 days ago
+- [justapps-it/justUi](https://github.com/justapps-it/justUi) · updated 2 days ago
+- [justapps-it/JustCode](https://github.com/justapps-it/JustCode) · updated 2 days ago
+- [justapps-it/JustShare](https://github.com/justapps-it/JustShare) · updated 2 days ago
+
+<sub>Auto-updated on 2026-12-05</sub>
+<!-- RECENT:END -->
+
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
 ## `> cat stack.toml`
 
