@@ -47,8 +47,6 @@ impl Matthias {
 - 🦀 Writing operating systems and audio tools in **Rust**
 - ⚡ Designing my own boards in **KiCad** — currently a stackable 4-PCB ESP32 Bluetooth speaker
 - 🤖 Training for **RoboCup Junior**
-- 🎢 Building **Happyphobia**, a horror game where every ride in the theme park is a different fear
-- 🍬 Designer for **Peterlini**, my family's artisanal candy shop
 
 <br>
 
