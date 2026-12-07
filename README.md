@@ -161,13 +161,13 @@ impl Matthias {
 <!-- RECENT:START -->
 ### 🔭 Recently active
 
-- [justapps-it/justOS](https://github.com/justapps-it/justOS) · updated 26 minutes ago
-- [matthias-peterlini/Oxbeat](https://github.com/matthias-peterlini/Oxbeat) · updated 2 days ago
-- [justapps-it/justUi](https://github.com/justapps-it/justUi) · updated 2 days ago
-- [justapps-it/JustCode](https://github.com/justapps-it/JustCode) · updated 2 days ago
-- [justapps-it/JustShare](https://github.com/justapps-it/JustShare) · updated 2 days ago
+- [justapps-it/justOS](https://github.com/justapps-it/justOS) · updated 1 hour ago
+- [justapps-it/JustChords](https://github.com/justapps-it/JustChords) · updated 7 hours ago
+- [justapps-it/JustCode](https://github.com/justapps-it/JustCode) · updated 7 hours ago
+- [justapps-it/justUi](https://github.com/justapps-it/justUi) · updated 7 hours ago
+- [justapps-it/JustClip](https://github.com/justapps-it/JustClip) · updated 7 hours ago
 
-<sub>Auto-updated on 2026-12-05</sub>
+<sub>Auto-updated on 2026-12-07</sub>
 <!-- RECENT:END -->
 
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
