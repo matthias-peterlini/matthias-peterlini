@@ -161,13 +161,13 @@ impl Matthias {
 <!-- RECENT:START -->
 ### 🔭 Recently active
 
-- [justapps-it/justOS](https://github.com/justapps-it/justOS) · updated just now
-- [ticly-it/TrentinoScuole](https://github.com/ticly-it/TrentinoScuole) · updated 3 hours ago
-- [justapps-it/JustShare](https://github.com/justapps-it/JustShare) · updated 23 hours ago
-- [matthias-peterlini/Better-ArduinoIDE](https://github.com/matthias-peterlini/Better-ArduinoIDE) · updated 5 days ago
-- [justapps-it/JustCode](https://github.com/justapps-it/JustCode) · updated 7 days ago
+- [justapps-it/justOS](https://github.com/justapps-it/justOS) · updated 3 minutes ago
+- [ticly-it/TrentinoScuole](https://github.com/ticly-it/TrentinoScuole) · updated 4 hours ago
+- [justapps-it/JustShare](https://github.com/justapps-it/JustShare) · updated 2 days ago
+- [matthias-peterlini/Better-ArduinoIDE](https://github.com/matthias-peterlini/Better-ArduinoIDE) · updated 7 days ago
+- [justapps-it/JustCode](https://github.com/justapps-it/JustCode) · updated 9 days ago
 
-<sub>Auto-updated on 2026-12-21</sub>
+<sub>Auto-updated on 2026-12-23</sub>
 <!-- RECENT:END -->
 
 <!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
